@@ -1,0 +1,6 @@
+deposit B 12
+deposit B -5
+balance A
+balance B
+history A
+history B

@@ -1,0 +1,15 @@
+
+  	  
+ 	deposit	 A   4 	
+ping A B
+Balance A
+balance
+history B more
+exit later
+balance A
+balance B
+history A
+history B
+exit
+deposit B 999
+balance B

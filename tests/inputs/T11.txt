@@ -1,0 +1,12 @@
+deposit A 3
+deposit A word
+deposit A 1.5
+deposit B +1
+deposit B ١
+deposit B 9223372036854775808
+deposit A -9223372036854775809
+transfer A B -1
+balance A
+balance B
+history A
+history B

@@ -1,0 +1,5 @@
+balance A
+balance B
+history A
+history B
+exit

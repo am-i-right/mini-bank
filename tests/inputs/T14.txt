@@ -1,0 +1,14 @@
+deposit A 2
+deposit B 999999
+transfer A B 3
+transfer A B 2
+balance A
+balance B
+history A
+history B
+transfer A B 1
+transfer A B 1
+balance A
+balance B
+history A
+history B

@@ -1,0 +1,12 @@
+deposit A 8
+balance a
+history b
+deposit C 1
+transfer X B word
+transfer A X word
+deposit X word extra
+transfer X B
+balance A
+balance B
+history A
+history B
