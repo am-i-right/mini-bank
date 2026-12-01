@@ -1,0 +1,11 @@
+--- evidence/versions/code_v1.0_training/Bank.java
++++ src/Bank.java
+@@ -56,7 +56,7 @@
+         if (sender == recipient) {
+             return "ERR_SAME_ACCOUNT";
+         }
+-        if (sender.balance <= amount) {
++        if (sender.balance < amount) {
+             return "ERR_FUNDS";
+         }
+         if (recipient.balance + amount > MAX_BALANCE) {
