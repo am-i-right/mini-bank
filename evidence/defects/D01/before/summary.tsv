@@ -1,0 +1,2 @@
+case	status	exit	input	expected	stdout	stderr
+T07	FAIL	0	tests/inputs/T07.txt	tests/expected/T07.txt	T07.stdout.txt	T07.stderr.txt

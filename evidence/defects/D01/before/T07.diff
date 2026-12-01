@@ -1,0 +1,13 @@
+--- tests/expected/T07.txt
++++ evidence/defects/D01/before/T07.stdout.txt
+@@ -1,7 +1,6 @@
+ OK
+-OK
++ERR_FUNDS
++BALANCE 100
+ BALANCE 0
+-BALANCE 100
+ DEPOSIT 100
+-OUT B 100
+-IN A 100
++EMPTY

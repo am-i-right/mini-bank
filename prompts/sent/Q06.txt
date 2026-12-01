@@ -1,0 +1,1 @@
+Q06. Шаг D, учебная копия D01. В каталоге /workspace/mini-bank выполни контракт prompts/packets/Q06.md. Сохрани полный анализ в prompts/responses/Q06.md и верни в чат путь к нему.
