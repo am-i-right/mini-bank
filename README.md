@@ -2,11 +2,17 @@
 
 Консольная программа на Java 17 ведёт два учебных счёта, A и B. Она принимает пополнения и переводы в целых копейках, показывает остатки и историю. Новый запуск открывает оба счёта с нулевым балансом.
 
-## Материалы для сдачи
+## Комплект для автора
 
-- [Скачать отчёт PDF](https://github.com/am-i-right/mini-bank/raw/refs/heads/main/submission/MiniBank_Report.pdf)
-- [Скачать проверенный проект ZIP](https://github.com/am-i-right/mini-bank/raw/refs/heads/main/submission/MiniBank.zip)
-- [Журнал запросов и решений](docs/journal.md) · [Результаты запусков](evidence/final/summary.tsv) · [Матрица требований](docs/traceability_matrix.md) · [Акт приёмки](docs/acceptance.md)
+**Текущая редакция — DRAFT.** Программа прошла техническую приёмку. До персональной сдачи остаются семь действий студента, включая собственный запуск на JDK 17. Заполненную форму и личные протоколы передают приватно.
+
+- [Скачать отчёт DRAFT (PDF)](https://github.com/am-i-right/mini-bank/raw/refs/heads/main/submission/MiniBank_Report_DRAFT.pdf) · [Скачать проект DRAFT (ZIP)](https://github.com/am-i-right/mini-bank/raw/refs/heads/main/submission/MiniBank_DRAFT.zip)
+- [Семь действий автора](AUTHOR_TODO.md) · [Единая форма](AUTHOR_INPUT.md) · [Инструкция для PowerShell и Bash](docs/author_verification.md)
+- [Журнал фактических запросов](docs/journal.md) · [Матрица R01–R12](docs/traceability_matrix.md) · [Акт приёмки](docs/acceptance.md)
+- [Семь замечаний к документации](docs/documentation_review.md) · [Сверка 32 критериев](docs/grading_checklist.md) · [Источник PDF](docs/report.md)
+- [Проверка распакованного архива](evidence/documentation_review/release_check.md) · [SHA-256 распространяемых файлов](submission/DRAFT_CHECK.md) · [Приватная персонализация](docs/finalization.md)
+
+Предыдущая поставка с именами без DRAFT сохранена в [коммите 771f7d2](https://github.com/am-i-right/mini-bank/tree/771f7d2b9062905383f05399461fe635b7eaa386/submission). Она фиксирует первоначальную техническую приёмку.
 
 ## Запуск
 

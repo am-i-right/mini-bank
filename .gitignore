@@ -4,3 +4,7 @@
 __pycache__/
 /.idea/
 .DS_Store
+
+/evidence/author_verification/
+/evidence/author_session/
+/AUTHOR_INPUT.private.md
