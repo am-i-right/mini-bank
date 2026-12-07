@@ -1,0 +1,9 @@
+deposit A 1000000
+deposit A 1
+deposit B 999999
+deposit B 1
+deposit B 1
+balance A
+balance B
+history A
+history B

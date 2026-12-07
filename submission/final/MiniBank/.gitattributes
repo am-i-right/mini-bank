@@ -1,0 +1,9 @@
+* text=auto
+*.txt text eol=lf
+*.java text eol=lf
+*.md text eol=lf
+*.tsv text eol=lf
+*.py text eol=lf
+*.zip binary
+*.pdf binary
+*.docx binary

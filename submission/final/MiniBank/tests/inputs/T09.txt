@@ -1,0 +1,8 @@
+deposit A 5
+transfer A A 0
+transfer A A 6
+transfer A A 1
+balance A
+balance B
+history A
+history B

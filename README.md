@@ -2,9 +2,17 @@
 
 Консольная программа на Java 17 ведёт два учебных счёта, A и B. Она принимает пополнения и переводы в целых копейках, показывает остатки и историю. Новый запуск открывает оба счёта с нулевым балансом.
 
-## Комплект для автора
+## Итоговый комплект для сдачи
 
-**Текущая редакция — DRAFT.** Программа прошла техническую приёмку. До персональной сдачи остаются семь действий студента, включая собственный запуск на JDK 17. Заполненную форму и личные протоколы передают приватно.
+- [Скачать проект MiniBank.zip](https://raw.githubusercontent.com/am-i-right/mini-bank/refs/heads/main/submission/final/MiniBank.zip)
+- [Скачать редактируемый отчёт Word (.docx)](https://raw.githubusercontent.com/am-i-right/mini-bank/refs/heads/main/submission/final/MiniBank_Report.docx)
+- [Открыть все файлы распакованного проекта](submission/final/MiniBank/)
+
+В Word можно менять текст, заголовки и таблицы. Для сдачи в PDF выберите «Файл» → «Сохранить как» → «PDF».
+
+## Материалы подготовки
+
+Ниже сохранены предварительная редакция и история разработки. Личный прогон на Windows с JDK 17.0.12 и итоговый вердикт входят в [акт приёмки итогового комплекта](submission/final/MiniBank/docs/acceptance.md).
 
 - [Скачать отчёт DRAFT (PDF)](https://github.com/am-i-right/mini-bank/raw/refs/heads/main/submission/MiniBank_Report_DRAFT.pdf) · [Скачать проект DRAFT (ZIP)](https://github.com/am-i-right/mini-bank/raw/refs/heads/main/submission/MiniBank_DRAFT.zip)
 - [Семь действий автора](AUTHOR_TODO.md) · [Единая форма](AUTHOR_INPUT.md) · [Инструкция для PowerShell и Bash](docs/author_verification.md)

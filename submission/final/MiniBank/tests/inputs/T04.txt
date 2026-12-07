@@ -1,0 +1,6 @@
+deposit A 0
+transfer A B 0
+balance A
+balance B
+history A
+history B

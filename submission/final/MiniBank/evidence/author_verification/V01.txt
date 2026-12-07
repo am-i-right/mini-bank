@@ -1,0 +1,5 @@
+java 17.0.12+8-LTS-286
+javac --release 17 -encoding UTF-8 -d out\classes-13428890025933482577 src\Bank.java src\Main.java
+compile exit 0
+compiler javac 17.0.12
+launch java -cp out\classes-13428890025933482577 Main

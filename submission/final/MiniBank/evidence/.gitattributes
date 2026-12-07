@@ -1,0 +1,4 @@
+# Keep the original bytes of the Windows terminal logs.
+author_session/** -text !eol whitespace=cr-at-eol
+author_verification/** -text !eol whitespace=cr-at-eol
+author_verification_jdk21/** -text !eol whitespace=cr-at-eol

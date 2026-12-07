@@ -1,0 +1,7 @@
+case	status	exit	input	expected	stdout	stderr
+T07	PASS	0	tests/inputs/T07.txt	tests/expected/T07.txt	T07.stdout.txt	T07.stderr.txt
+T06	PASS	0	tests/inputs/T06.txt	tests/expected/T06.txt	T06.stdout.txt	T06.stderr.txt
+T08	PASS	0	tests/inputs/T08.txt	tests/expected/T08.txt	T08.stdout.txt	T08.stderr.txt
+T03	PASS	0	tests/inputs/T03.txt	tests/expected/T03.txt	T03.stdout.txt	T03.stderr.txt
+T09	PASS	0	tests/inputs/T09.txt	tests/expected/T09.txt	T09.stdout.txt	T09.stderr.txt
+T14	PASS	0	tests/inputs/T14.txt	tests/expected/T14.txt	T14.stdout.txt	T14.stderr.txt

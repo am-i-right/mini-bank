@@ -1,0 +1,38 @@
+укажи, что мне необходимо сделать, после того, как я проверил работоспособность приложения и заполнил все поля AUTHOR_INPUT.md, а также выполнил все команды из следующего списка, полностью проверив работоспособность проекта. Стоит запушить все изменения на гит или отправить отдельные файлы в данный чат?
+
+
+```powershell
+New-Item -ItemType Directory -Force out/author,evidence/author_session | Out-Null
+(Get-Date).ToString('o') | Set-Content -Encoding utf8 evidence/author_session/date.txt
+[Environment]::OSVersion.VersionString | Set-Content -Encoding utf8 evidence/author_session/os.txt
+cmd /d /c 'java -version > evidence\author_session\java.txt 2>&1'
+cmd /d /c 'javac -version > evidence\author_session\javac.txt 2>&1'
+cmd /d /c 'javac --release 17 -encoding UTF-8 -d out/author src/Main.java src/Bank.java > evidence\author_session\compile.stdout.txt 2> evidence\author_session\compile.stderr.txt'
+$compileStatus = $LASTEXITCODE
+$compileStatus | Set-Content -Encoding utf8 evidence/author_session/compile.exit.txt
+if ($compileStatus -ne 0) { throw 'Сохраните протокол ошибки компиляции' }
+
+```
+
+Запустите программу, введите команды из раздела «Ручной сеанс» ниже, заканчивая exit. Команда Tee-Object сохранит увиденный вывод.
+```powershell
+imagejava -cp out/author Main 2> evidence/author_session/manual.stderr.txt | Tee-Object -FilePath evidence/author_session/manual.stdout.txt
+$LASTEXITCODE | Set-Content -Encoding utf8 evidence/author_session/manual.exit.txt
+java tests/Verify.java src evidence/author_verification
+	$LASTEXITCODE | Set-Content -Encoding utf8 evidence/author_session/runner.exit.txt
+
+Ручной сеанс
+Команды ниже вводятся в работающий Main, по одной на строку. Вход также сохранён в docs/manual_session.stdin.txt.
+
+deposit A 100
+transfer A B 40
+transfer A B 60
+transfer A B 1
+transfer B B 1
+deposit B -1
+balance A
+balance B
+history A
+history B
+exit
+```

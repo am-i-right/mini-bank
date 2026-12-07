@@ -1,0 +1,5 @@
+deposit A 125
+transfer A B 100
+balance A
+history B
+exit

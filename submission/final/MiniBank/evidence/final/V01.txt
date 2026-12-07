@@ -1,0 +1,5 @@
+java 17.0.19+10-1-deb12u2-Debian
+javac --release 17 -encoding UTF-8 -d out/classes-18332315734420872521 src/Bank.java src/Main.java
+compile exit 0
+compiler javac 17.0.19
+launch java -cp out/classes-18332315734420872521 Main

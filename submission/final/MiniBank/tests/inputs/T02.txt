@@ -1,0 +1,7 @@
+deposit A 125
+balance A
+deposit A 0001
+balance A
+balance B
+history A
+history B
